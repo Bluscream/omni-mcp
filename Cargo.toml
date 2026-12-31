@@ -35,7 +35,7 @@ tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 
 # Tool implementations
 similar = "2.6"
-quick-xml = "0.37"
+quick-xml = "0.43"
 regex = "1.11"
 ignore = "0.4"
 memchr = "2.7"
