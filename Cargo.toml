@@ -45,7 +45,7 @@ urlencoding = "2.1"
 russh = "0.63"
 russh-sftp = "2.4"
 sha2 = "0.10"
-base64 = "0.22"
+base64 = "0.23"
 common-mcp = { git = "https://github.com/Bluscream/common-mcp", branch = "rust", version = "0.1.0" }
 resx-mcp = { git = "https://github.com/Bluscream/resx-mcp", branch = "rust", version = "0.1.0" }
 everything-search-mcp = { git = "https://github.com/Bluscream/everything-search-mcp", branch = "rust", version = "0.1.0" }
